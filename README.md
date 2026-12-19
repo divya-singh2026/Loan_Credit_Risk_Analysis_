@@ -125,3 +125,4 @@ The project helped me improve my Excel analytics skills and understand how data 
 **Created by:** Divya Singh
 **Domain:** Banking & Financial Services
 **Primary Tool:** Microsoft Excel
+Screenshot :- https://github.com/divya-singh2026/Loan_Credit_Risk_Analysis_/blob/main/Loan_credit_%20Risk.png
